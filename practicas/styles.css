@@ -1,0 +1,97 @@
+.actualidad{
+    background-color:#ffcc00;
+    color: blue;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background-color: #0033a0;
+    color: #ffcc00;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.inicio img {
+    width: 100%;
+    height: auto;
+}
+
+.inicio p {
+    padding: 20px;
+    text-align: justify;
+    background-color: #fff;
+}
+
+.galeria {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.galeria .imagenes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.galeria img {
+    width: 200px;
+    height: 130px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.1);
+}
+
+.curiosidades {
+    background-color: #fff;
+    padding: 30px;
+}
+
+.curiosidades ul {
+    list-style: none;
+    padding: 0;
+}
+
+.curiosidades li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+
+footer {
+    background-color: #002a7f;
+    color: #ffcc00;
+    text-align: center;
+    padding: 10px;
+}
